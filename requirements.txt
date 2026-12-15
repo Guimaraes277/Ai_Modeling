@@ -1,0 +1,12 @@
+# Bibliotecas usadas no notebook Analise_Airbnb.ipynb
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+
+# Só para gerar a apresentação e o sumário executivo (pasta scripts_entregaveis)
+python-pptx
+python-docx
+pillow

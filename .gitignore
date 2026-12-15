@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Este projeto ---
+# Dados originais: maiores do que o limite de 100 MB do GitHub (vão em ZIP na pasta dados/)
+/Listings.csv
+/Reviews.csv
+# Trabalhos de outros grupos e programa da UC (documentos de terceiros)
+Grupo*.pdf
+PUC_AI Data Modeling*.pdf
+# Ficheiros temporários do Office
+~$*
